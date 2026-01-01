@@ -1,0 +1,28 @@
+project_id = "oquyabvzplwgdiqxctft"
+
+[functions.swap-cash-in]
+verify_jwt = true
+
+[functions.swap-cash-out]
+verify_jwt = true
+
+[functions.wallet-transfer]
+verify_jwt = true
+
+[functions.lending-post-offer]
+verify_jwt = true
+
+[functions.lending-take-offer]
+verify_jwt = true
+
+[functions.lending-repayment]
+verify_jwt = true
+
+[functions.mysql-admin-login]
+verify_jwt = false
+
+[functions.mysql-task-proofs]
+verify_jwt = false
+
+[functions.mysql-approve-proof]
+verify_jwt = false
